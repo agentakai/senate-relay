@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T01:19:22.265391+00:00",
+ "generated_at": "2026-12-05T08:12:55.493482+00:00",
  "window_days": 60,
- "since": "2026-10-05",
+ "since": "2026-10-06",
  "filings": [
   {
    "uuid": "0541be4f-4f96-4d84-8d6f-d349f218bb2a",
@@ -1738,6 +1738,39 @@
      "type": "Sale (Full)",
      "amount": "$250,001 - $500,000",
      "comment": "--"
+    }
+   ]
+  },
+  {
+   "uuid": "79f071aa-f042-4d52-b525-8ebc5808d09c",
+   "kind": "ptr",
+   "first": "Timothy P",
+   "last": "Sheehy",
+   "office": "Sheehy, Tim (Senator)",
+   "title": "Periodic Transaction Report for 12/04/2026",
+   "filed": "2026-12-04",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+   "state": "MT",
+   "transactions": [
+    {
+     "date": "06/30/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical Company: Select Medical (Mechanicsburg, PA) Description: Healthcare Facilities",
+     "asset_type": "Non-Public Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
+    },
+    {
+     "date": "10/20/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC Company: Primary Care Parent II, LLC (Louisville, KY) Description: Joint Venture Healthcare Provider",
+     "asset_type": "Non-Public Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
     }
    ]
   }
