@@ -1,41 +1,8 @@
 {
- "generated_at": "2026-12-06T07:57:38.471775+00:00",
+ "generated_at": "2026-12-07T08:44:49.732779+00:00",
  "window_days": 60,
- "since": "2026-10-07",
+ "since": "2026-10-08",
  "filings": [
-  {
-   "uuid": "0541be4f-4f96-4d84-8d6f-d349f218bb2a",
-   "kind": "ptr",
-   "first": "John",
-   "last": "Fetterman",
-   "office": "Fetterman, John (Senator)",
-   "title": "Periodic Transaction Report for 10/07/2026",
-   "filed": "2026-10-07",
-   "url": "https://efdsearch.senate.gov/search/view/ptr/0541be4f-4f96-4d84-8d6f-d349f218bb2a/",
-   "state": "PA",
-   "transactions": [
-    {
-     "date": "09/16/2026",
-     "owner": "Child",
-     "ticker": "--",
-     "asset": "DELL INTL LLC/EMC CORP Rate/Coupon: 5.6% Matures: 2033-09-15",
-     "asset_type": "Corporate Bond",
-     "type": "Purchase",
-     "amount": "$1,001 - $15,000",
-     "comment": "--"
-    },
-    {
-     "date": "09/15/2026",
-     "owner": "Child",
-     "ticker": "--",
-     "asset": "DELL INTL LLC/EMC CORP Rate/Coupon: 5.6% Matures: 2033-09-15",
-     "asset_type": "Corporate Bond",
-     "type": "Purchase",
-     "amount": "$1,001 - $15,000",
-     "comment": "--"
-    }
-   ]
-  },
   {
    "uuid": "7dfdae57-9401-4bf1-9059-85d1e5ee4a84",
    "kind": "ptr",
