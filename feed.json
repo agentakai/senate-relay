@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T08:44:49.732779+00:00",
+ "generated_at": "2026-12-08T11:06:43.769662+00:00",
  "window_days": 60,
- "since": "2026-10-08",
+ "since": "2026-10-09",
  "filings": [
   {
    "uuid": "7dfdae57-9401-4bf1-9059-85d1e5ee4a84",
@@ -1738,6 +1738,49 @@
      "type": "Sale (Full)",
      "amount": "$1,001 - $15,000",
      "comment": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
+    }
+   ]
+  },
+  {
+   "uuid": "66d86a8b-53af-49e8-b99d-95da7b3bdbe6",
+   "kind": "ptr",
+   "first": "Thomas H",
+   "last": "Tuberville",
+   "office": "Tuberville, Tommy (Senator)",
+   "title": "Periodic Transaction Report for 12/07/2026",
+   "filed": "2026-12-07",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+   "state": "AL",
+   "transactions": [
+    {
+     "date": "11/30/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "AAPL - Apple Inc. - Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$50,001 - $100,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/30/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "GOOGL - Alphabet Inc. - Class A Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$15,001 - $50,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/30/2026",
+     "owner": "Joint",
+     "ticker": "--",
+     "asset": "ORCL - Oracle Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
     }
    ]
   }
