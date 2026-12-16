@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T19:44:06.720631+00:00",
+ "generated_at": "2026-12-16T11:51:11.213364+00:00",
  "window_days": 60,
- "since": "2026-10-16",
+ "since": "2026-10-17",
  "filings": [
   {
    "uuid": "7dfdae57-9401-4bf1-9059-85d1e5ee4a84",
@@ -1864,6 +1864,52 @@
      "type": "Purchase",
      "amount": "$250,001 - $500,000",
      "comment": "--"
+    }
+   ]
+  },
+  {
+   "uuid": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
+   "kind": "ptr",
+   "first": "Alan",
+   "last": "Armstrong",
+   "office": "Armstrong, Alan (Senator)",
+   "title": "Periodic Transaction Report for 12/15/2026",
+   "filed": "2026-12-15",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+   "state": null,
+   "transactions": [
+    {
+     "date": "11/25/2026",
+     "owner": "Joint",
+     "ticker": "--",
+     "asset": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "--"
+    }
+   ]
+  },
+  {
+   "uuid": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+   "kind": "ptr",
+   "first": "A. Mitchell",
+   "last": "McConnell, Jr.",
+   "office": "McConnell, A. Mitchell Jr. (Senator)",
+   "title": "Periodic Transaction Report for 12/15/2026",
+   "filed": "2026-12-15",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+   "state": "KY",
+   "transactions": [
+    {
+     "date": "12/01/2026",
+     "owner": "Spouse",
+     "ticker": "WFC",
+     "asset": "Wells Fargo & Company Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$15,001 - $50,000",
+     "comment": "Dividend Reinvestment"
     }
    ]
   }
