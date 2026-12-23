@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T06:54:41.073865+00:00",
+ "generated_at": "2026-12-23T06:22:54.970075+00:00",
  "window_days": 60,
- "since": "2026-10-23",
+ "since": "2026-10-24",
  "filings": [
   {
    "uuid": "e67780bf-56e4-46f0-a81e-574a701dd539",
@@ -1691,6 +1691,525 @@
      "type": "Purchase",
      "amount": "$15,001 - $50,000",
      "comment": "Dividend Reinvestment"
+    }
+   ]
+  },
+  {
+   "uuid": "50c9381a-112f-41da-85d0-3ec7d3e1ef80",
+   "kind": "ptr",
+   "first": "John",
+   "last": "Boozman",
+   "office": "Boozman, John (Senator)",
+   "title": "Periodic Transaction Report for 12/22/2026",
+   "filed": "2026-12-22",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/",
+   "state": "AR",
+   "transactions": [
+    {
+     "date": "11/27/2026",
+     "owner": "Joint",
+     "ticker": "SPYM",
+     "asset": "Tradr 2X Long SPY Monthly ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/19/2026",
+     "owner": "Joint",
+     "ticker": "NVDA",
+     "asset": "NVIDIA Corporation - Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "--",
+     "asset": "TPYP - Tortoise North American Pipeline Fund",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "CMBS",
+     "asset": "iShares CMBS ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "RNWGX",
+     "asset": "NEW WORLD FUND INC - Class R-6",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "GIGB",
+     "asset": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "JMBS",
+     "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "GEM",
+     "asset": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "HYBB",
+     "asset": "iShares BB Rated Corporate Bond ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/06/2026",
+     "owner": "Joint",
+     "ticker": "CVS",
+     "asset": "CVS Health Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/06/2026",
+     "owner": "Joint",
+     "ticker": "SYY",
+     "asset": "Sysco Holdings Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "COF",
+     "asset": "Capital One Financial Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "GNRC",
+     "asset": "Generac Holdlings Inc. Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "BABA",
+     "asset": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "GOOGL",
+     "asset": "Alphabet Inc. - Class A Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    }
+   ]
+  },
+  {
+   "uuid": "9285785f-5c74-4160-b9cb-6a3d8d364f9f",
+   "kind": "ptr",
+   "first": "John",
+   "last": "Boozman",
+   "office": "Boozman, John (Senator)",
+   "title": "Periodic Transaction Report for 12/22/2026",
+   "filed": "2026-12-22",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+   "state": "AR",
+   "transactions": [
+    {
+     "date": "11/27/2026",
+     "owner": "Joint",
+     "ticker": "WFC",
+     "asset": "Wells Fargo & Company Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/27/2026",
+     "owner": "Joint",
+     "ticker": "ETN",
+     "asset": "Eaton Corporation, PLC Ordinary Shares",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/27/2026",
+     "owner": "Joint",
+     "ticker": "DVN",
+     "asset": "Devon Energy Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/19/2026",
+     "owner": "Joint",
+     "ticker": "MSI",
+     "asset": "Motorola Solutions, Inc. Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "VEA",
+     "asset": "Vanguard Developed Markets Index Fund - ETF Shares",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "SPYM",
+     "asset": "Tradr 2X Long SPY Monthly ETF",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "IVV",
+     "asset": "iShares Core S&P 500 ETF",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "DALCX",
+     "asset": "Dean Mid Cap Value Fund",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "MSFT",
+     "asset": "Microsoft Corporation - Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "MDY",
+     "asset": "State Street SPDR S&P MIDCAP 400 ETF Trust",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "EFA",
+     "asset": "iShares MSCI EAFE ETF",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "IWM",
+     "asset": "iShares Russell 2000 ETF",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "AAPL",
+     "asset": "Apple Inc. - Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/06/2026",
+     "owner": "Joint",
+     "ticker": "IVV",
+     "asset": "iShares Core S&P 500 ETF",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "COST",
+     "asset": "Costco Wholesale Corporation - Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "ABBV",
+     "asset": "AbbVie Inc. Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Partial)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "MA",
+     "asset": "Mastercard Incorporated Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "ECL",
+     "asset": "Ecolab Inc. Common Stock",
+     "asset_type": "Stock",
+     "type": "Sale (Full)",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    }
+   ]
+  },
+  {
+   "uuid": "faa857d3-c22a-44c7-ad42-79020a0f256c",
+   "kind": "ptr",
+   "first": "John",
+   "last": "Boozman",
+   "office": "Boozman, John (Senator)",
+   "title": "Periodic Transaction Report for 12/22/2026 (Amendment 1)",
+   "filed": "2026-12-22",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/",
+   "state": "AR",
+   "transactions": [
+    {
+     "date": "11/27/2026",
+     "owner": "Joint",
+     "ticker": "SPYM",
+     "asset": "Tradr 2X Long SPY Monthly ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/19/2026",
+     "owner": "Joint",
+     "ticker": "NVDA",
+     "asset": "NVIDIA Corporation - Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "TPYP",
+     "asset": "Tortoise North American Pipeline Fund",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "CMBS",
+     "asset": "iShares CMBS ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "RNWGX",
+     "asset": "NEW WORLD FUND INC - Class R-6",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "GIGB",
+     "asset": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "JMBS",
+     "asset": "Janus Henderson Mortgage-Backed Securities ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "GEM",
+     "asset": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/10/2026",
+     "owner": "Joint",
+     "ticker": "HYBB",
+     "asset": "iShares BB Rated Corporate Bond ETF",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/06/2026",
+     "owner": "Joint",
+     "ticker": "CVS",
+     "asset": "CVS Health Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/06/2026",
+     "owner": "Joint",
+     "ticker": "SYY",
+     "asset": "Sysco Holdings Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "COF",
+     "asset": "Capital One Financial Corporation Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "GNRC",
+     "asset": "Generac Holdlings Inc. Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "BABA",
+     "asset": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "date": "11/05/2026",
+     "owner": "Joint",
+     "ticker": "GOOGL",
+     "asset": "Alphabet Inc. - Class A Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
     }
    ]
   }
