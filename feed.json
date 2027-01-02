@@ -1,41 +1,8 @@
 {
- "generated_at": "2026-12-31T07:01:28.228388+00:00",
+ "generated_at": "2027-01-02T06:54:58.084948+00:00",
  "window_days": 60,
- "since": "2026-11-01",
+ "since": "2026-11-03",
  "filings": [
-  {
-   "uuid": "02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c",
-   "kind": "ptr",
-   "first": "Sheldon",
-   "last": "Whitehouse",
-   "office": "Whitehouse, Sheldon (Senator)",
-   "title": "Periodic Transaction Report for 11/02/2026",
-   "filed": "2026-11-02",
-   "url": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
-   "state": "RI",
-   "transactions": [
-    {
-     "date": "10/15/2026",
-     "owner": "Spouse",
-     "ticker": "MSFT",
-     "asset": "Microsoft Corporation - Common Stock",
-     "asset_type": "Stock",
-     "type": "Sale (Partial)",
-     "amount": "$1,001 - $15,000",
-     "comment": "--"
-    },
-    {
-     "date": "10/15/2026",
-     "owner": "Spouse",
-     "ticker": "AMGN",
-     "asset": "Amgen Inc. - Common Stock",
-     "asset_type": "Stock",
-     "type": "Sale (Full)",
-     "amount": "$15,001 - $50,000",
-     "comment": "--"
-    }
-   ]
-  },
   {
    "uuid": "a89c0c6b-4c12-4955-98f9-3a54ca52d8a3",
    "kind": "ptr",
